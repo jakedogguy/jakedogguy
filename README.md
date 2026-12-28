@@ -5,8 +5,8 @@
 </div>
 
 ```console
-pablo@upv:~$ ros2 node info /pablo
-/pablo
+jakedogguy@upv:~$ ros2 node info /personal
+/personal
   Subscribers:
     /robotics: upv_msgs/msg/StudentAndResearcher
   Publishers:
