@@ -16,6 +16,7 @@ jakedogguy@upv:~$ ros2 node info /personal
     /mai_ripper: tidal_srvs/srv/Download
     /mai_dial: tidal_srvs/srv/MakePlaylist
     /halo: web_srvs/srv/DoATrick
+    /releste: reinforcement_learning_srvs/srv/LearnToBeatCeleste
 ```
 
-[ros2_dam](https://github.com/jakedogguy/ros2_dam) &nbsp;/&nbsp; [idf_lbr_fri_ros2_stack](https://github.com/jakedogguy/idf_lbr_fri_ros2_stack) &nbsp;/&nbsp; [mai-ripper](https://github.com/jakedogguy/mai-ripper) &nbsp;/&nbsp; [mai-dial](https://github.com/jakedogguy/mai-dial)
+[ros2_dam](https://github.com/jakedogguy/ros2_dam) &nbsp;/&nbsp; [idf_lbr_fri_ros2_stack](https://github.com/jakedogguy/idf_lbr_fri_ros2_stack) &nbsp;/&nbsp; [mai-ripper](https://github.com/jakedogguy/mai-ripper) &nbsp;/&nbsp; [mai-dial](https://github.com/jakedogguy/mai-dial) / [Releste](https://github.com/jakedogguy/releste)
